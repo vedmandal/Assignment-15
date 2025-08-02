@@ -1,0 +1,39 @@
+/* Place only CSS styles here. Example: */
+
+.weather-container {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 24px;
+  background: #8f1d1d;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.input-group {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #1f0911;
+}
+
+button {
+  padding: 8px 16px;
+  border-radius: 4px;
+  border: none;
+  background: #007bff;
+  color: #fff;
+  cursor: pointer;
+}
+
+.weather-info {
+  margin-top: 16px;
+  background: #e3f2fd;
+  padding: 16px;
+  border-radius: 8px;
+}
